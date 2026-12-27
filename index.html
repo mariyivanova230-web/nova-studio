@@ -215,7 +215,15 @@ section h2{text-wrap:balance}
     <select name="type" aria-label="Тип проекта"><option value="">Тип проекта (необязательно)</option><option>Лендинг</option><option>Сайт компании</option><option>Интернет-магазин</option><option>Приложение</option><option>AI-решение</option></select>
     <textarea name="message" maxlength="2000" required rows="4" placeholder="Что нужно сделать?" aria-label="Что нужно сделать?"></textarea>
     <input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="consent" required style="width:20px;height:20px;flex:none"><span>Согласен(на) на обработку моих данных по <a href="#privacy" onclick="document.getElementById('privacy').open=true">политике конфиденциальности</a></span></label>
     <button class="btn">Отправить заявку</button>
+    <details id="privacy"><summary>Политика конфиденциальности</summary>
+      <p><b>Кто получает данные:</b> Nova Studio, mariyivanova230@gmail.com.</p>
+      <p><b>Какие данные:</b> имя, email, телефон или Telegram, тип проекта и текст заявки.</p>
+      <p><b>Зачем:</b> чтобы ответить на заявку и обсудить проект.</p>
+      <p><b>Сторонние сервисы:</b> заявки передаются через Formspree на почту Google. Сайт размещён на GitHub Pages и загружает шрифты Google; эти сервисы могут получать технические данные, например IP-адрес.</p>
+      <p><b>Срок и права:</b> данные хранятся, пока нужны для ответа и работы над проектом. Напишите на почту, чтобы узнать, исправить или удалить свои данные или отозвать согласие.</p>
+    </details>
     <p id="msg" role="status"></p>
   </form>
 </div></section>
